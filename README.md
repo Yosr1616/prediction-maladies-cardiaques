@@ -22,3 +22,4 @@ Le fichier du modèle (`modele_final.joblib`) doit être placé dans le dossier 
 
 ## Auteures
 Nada Belaid, Yosr Najar
+# prediction-maladies-cardiaques
