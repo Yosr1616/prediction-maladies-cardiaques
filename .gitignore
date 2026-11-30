@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+*.joblib
+historique_analyses.csv
+hf_space/
+hf_space.zip
